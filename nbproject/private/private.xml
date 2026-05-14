@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/xampp/htdocs/GoGym/models/PaymentService.php</file>
+            <file>file:/C:/xampp/htdocs/GoGym/api/payment_api.php</file>
+            <file>file:/C:/xampp/htdocs/GoGym/views/select_payment.php</file>
+            <file>file:/C:/xampp/htdocs/GoGym/views/admin_billing.php</file>
+            <file>file:/C:/xampp/htdocs/GoGym/models/PendingState.php</file>
+            <file>file:/C:/xampp/htdocs/GoGym/models/CompletedState.php</file>
+            <file>file:/C:/xampp/htdocs/GoGym/views/checkout.php</file>
+            <file>file:/C:/xampp/htdocs/GoGym/views/order_history.php</file>
+            <file>file:/C:/xampp/htdocs/GoGym/views/payment_history.php</file>
+            <file>file:/C:/xampp/htdocs/GoGym/views/pt_checkout.php</file>
+        </group>
+    </open-files>
+</project-private>
